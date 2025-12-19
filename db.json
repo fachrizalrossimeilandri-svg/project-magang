@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "user@test.com",
+      "password": "123456",
+      "name": "Budi",
+      "phone": "08123456789"
+    }
+  ],
+  "packages": [
+    {
+      "id": "1",
+      "name": "Internet 10GB",
+      "operator": "Telkomsel",
+      "quota": "10 GB",
+      "validity": "30 hari",
+      "price": 50000,
+      "tag": "Best Seller",
+      "type": "internet"
+    },
+    {
+      "id": "2",
+      "name": "Internet 5GB",
+      "operator": "XL",
+      "quota": "5 GB",
+      "validity": "30 hari",
+      "price": 25000,
+      "tag": "Promo",
+      "type": "internet"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "00e1",
+      "userId": "1",
+      "packageId": "1",
+      "phone": "08123456789",
+      "status": "SUCCESS",
+      "createdAt": "2025-12-17T13:09:18.308Z"
+    },
+    {
+      "id": "bcf5",
+      "userId": "1",
+      "packageId": "2",
+      "phone": "08123456789",
+      "status": "SUCCESS",
+      "createdAt": "2025-12-17T13:09:19.624Z"
+    },
+    {
+      "id": "9d7e",
+      "userId": "1",
+      "packageId": "2",
+      "phone": "08123456789",
+      "status": "SUCCESS",
+      "createdAt": "2025-12-17T13:14:04.031Z"
+    }
+  ]
+}
